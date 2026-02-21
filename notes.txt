@@ -1,0 +1,2 @@
+Hello we are in the first git file. 
+I'm learning git stpe-by-step.
