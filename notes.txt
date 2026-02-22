@@ -1,2 +1,5 @@
 Hello we are in the first git file. 
 I'm learning git stpe-by-step.
+
+This is my second update in git.
+Save it.
